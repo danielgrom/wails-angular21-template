@@ -1,0 +1,8 @@
+<div id="app">
+  <img id="logo" class="logo" src="assets/images/logo-universal.png" alt="logo">
+  <div class="result" id="result">{{ result }}</div>
+  <div class="input-box" id="input">
+    <input class="input" id="name" type="text" autocomplete="off" [(ngModel)]="name"/>
+    <button class="btn" (click)="greet()">Greet</button>
+  </div>
+</div>

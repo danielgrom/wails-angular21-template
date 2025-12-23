@@ -1,0 +1,7 @@
+{
+  "name": "Wails Angular 21 Template",
+  "shortname": "wails-angular21-template",
+  "author": "Daniel Garcia Romero <danielgr.angra@gmail.com>",
+  "description": "Template for Wails projects using Angular 21",
+  "helpurl": "https://github.com/danielgrom/wails-angular21-template/"
+}
